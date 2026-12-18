@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6",
+  "versionCode": 8,
+  "versionName": "1.0.7",
   "notes": {
-    "vi": "Có thông báo khi có phiên bản mới; sửa một số lỗi nhỏ, chạy ổn định và mượt hơn.",
-    "en": "A popup now tells you when a new version is available; small fixes for better stability and smoothness."
+    "vi": "Sửa một số lỗi nhỏ và tối ưu trải nghiệm.",
+    "en": "Fixed some minor bugs and improved the overall experience."
   }
 }
