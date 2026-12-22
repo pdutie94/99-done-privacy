@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.7",
+  "versionCode": 9,
+  "versionName": "1.0.8",
   "notes": {
-    "vi": "Sửa một số lỗi nhỏ và tối ưu trải nghiệm.",
-    "en": "Fixed some minor bugs and improved the overall experience."
+    "vi": "Thêm quảng cáo, sửa một số lỗi nhỏ và tối ưu trải nghiệm.",
+    "en": "Added ads, fixed some minor bugs and improved the overall experience."
   }
 }
