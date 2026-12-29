@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "1.0.9",
+  "versionCode": 11,
+  "versionName": "1.0.10",
   "notes": {
-    "vi": "Thêm màn mở đầu mới và sửa lỗi hiển thị sau quảng cáo.",
-    "en": "Added a new intro screen and fixed a display glitch after ads."
+    "vi": "Cập nhật game ngay trong ứng dụng, không cần mở Google Play.",
+    "en": "You can now update the game without leaving the app."
   }
 }
